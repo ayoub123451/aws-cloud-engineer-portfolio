@@ -1,0 +1,20 @@
+# Terraform working directory
+.terraform/
+.terraform-old/
+
+# Terraform state and backups
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+*.original
+
+# Personal variables and credentials
+*.tfvars
+*.tfvars.json
+.aws/
+credentials
+
+# Terraform plans and logs
+*.tfplan
+crash.log
+crash.*.log
