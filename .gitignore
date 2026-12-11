@@ -17,4 +17,31 @@ credentials
 # Terraform plans and logs
 *.tfplan
 crash.log
+
+
+
 crash.*.log
+terraform.tfvars
+*.tfstate
+*.tfstate.backup
+
+# Terraform files
+.terraform/
+.terraform-backup/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.backup
+
+# Sensitive variables
+terraform.tfvars
+*.auto.tfvars
+
+# Credentials
+.aws/
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
